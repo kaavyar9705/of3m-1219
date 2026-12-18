@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#d40000" />
+  <title>Our First 3 Months</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+
+  <!-- ============ PASSWORD GATE ============ -->
+  <section id="gate" aria-label="Password">
+    <div class="gate-card">
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="mono kicker">Restricted paddock · Kshiraj only</p>
+      <h1 class="gate-title">password pls</h1>
+      <div class="bubble him" id="gate-prompt"></div>
+      <form id="gate-form" autocomplete="off">
+        <input id="gate-input" type="text" inputmode="text" autocapitalize="off" spellcheck="false" placeholder="finish the text…" aria-label="Password" />
+        <button type="submit" class="btn">Lights out →</button>
+      </form>
+      <p id="gate-msg" class="gate-msg" role="status"></p>
+    </div>
+  </section>
+
+  <!-- ============ SITE ============ -->
+  <div id="site" hidden>
+    <nav class="topnav">
+      <a href="#top" class="brand"><span class="num">16</span> 3 MONTHS</a>
+      <div class="links">
+        <a href="#timeline">Timeline</a>
+        <a href="#map">Map</a>
+        <a href="#race">Race</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#wordle">Wordle</a>
+        <a href="#kisscam">Kiss cam</a>
+        <a href="#bucket">Bucket list</a>
+        <a href="#letter">Letter</a>
+        <a href="#photos">Photos</a>
+      </div>
+    </nav>
+
+    <header id="top" class="hero">
+      <div class="speedlines" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="mono kicker">Jul 14 → Dec 19, 2026</p>
+          <h1>Our First<br /><em>3 Months</em></h1>
+          <div class="stats" id="stats"></div>
+        </div>
+        <div class="hero-photos" id="hero-photos">
+          <div class="sticker s1" data-art="miffyIcon" aria-hidden="true"></div>
+          <div class="sticker s2" data-art="doghouse" aria-hidden="true"></div>
+          <div class="sticker s3" data-art="hex" aria-hidden="true"></div>
+          <div class="sticker s4" data-art="bear" aria-hidden="true"></div>
+          <div class="sticker s5" data-art="lizard" aria-hidden="true"></div>
+        </div>
+      </div>
+    </header>
+
+    <section id="timeline" class="section">
+      <div class="section-head">
+        <p class="sector">Sector 01 · Lap chart</p>
+        <h2>how we got here</h2>
+      </div>
+      <ol class="timeline" id="timeline-list"></ol>
+    </section>
+
+    <div class="band hexes">
+      <section id="map" class="section map-section">
+        <div class="section-head">
+          <p class="sector">Sector 02 · Settlements</p>
+          <h2>everywhere we've built</h2>
+          <p class="sub">a catan board of us. tap a settlement.</p>
+        </div>
+        <div class="map-wrap">
+          <div class="map-board" id="map-board"></div>
+          <aside class="map-panel" id="map-panel" aria-live="polite"></aside>
+        </div>
+        <div class="map-stats" id="map-stats"></div>
+      </section>
+    </div>
+
+    <section id="race" class="section race-section">
+      <div class="section-head">
+        <p class="sector">Sector 03 · Grand prix of us</p>
+        <h2>race for the memories</h2>
+      </div>
+      <div class="race-wrap">
+        <div class="race-stage" id="race-stage">
+          <canvas id="race-canvas" aria-label="Racing game"></canvas>
+          <div class="race-overlay" id="race-overlay"></div>
+        </div>
+        <div class="race-controls">
+          <button class="ctl" id="ctl-left" aria-label="Steer left">◀</button>
+          <span class="mono hint">← → keys, or hold either side</span>
+          <button class="ctl" id="ctl-right" aria-label="Steer right">▶</button>
+        </div>
+        <div class="memory-shelf" id="memory-shelf" aria-label="Unlocked memories"></div>
+      </div>
+    </section>
+
+    <div class="band hexes">
+      <section id="quiz" class="section">
+        <div class="section-head">
+          <p class="sector">Sector 04 · Qualifying</p>
+          <h2>how well do u know us?</h2>
+        </div>
+        <div class="quiz-card" id="quiz-card"></div>
+      </section>
+    </div>
+
+    <section id="wordle" class="section wordle-section">
+      <div class="section-head">
+        <p class="sector">Sector 05 · Wordle</p>
+        <h2>wordles abt us</h2>
+      </div>
+      <div class="wordle" id="wordle-game"></div>
+    </section>
+
+    <div class="band kisscam-band">
+      <section id="kisscam" class="section">
+        <div class="section-head">
+          <p class="sector">Sector 06 · Kiss cam</p>
+          <h2>kiss cam 💋</h2>
+          <div class="kc-lizard" data-art="lizard" aria-hidden="true"></div>
+        </div>
+        <div class="kisscam" id="kisscam-grid"></div>
+      </section>
+    </div>
+
+    <div class="band carbon">
+      <section id="bucket" class="section bucket-section">
+        <div class="section-head">
+          <p class="sector">Sector 07 · Next season</p>
+          <h2>the bucket list</h2>
+        </div>
+        <div id="bucket-list"></div>
+      </section>
+    </div>
+
+    <div class="band rosso">
+      <section id="letter" class="section letter-section">
+        <div class="section-head">
+          <p class="sector">Podium</p>
+          <h2>one last thing</h2>
+        </div>
+        <div id="letter-area"></div>
+      </section>
+    </div>
+
+    <section id="photos" class="section">
+      <div class="section-head">
+        <p class="sector">Sector 08 · Camera roll</p>
+        <h2>all of the photos</h2>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-art" aria-hidden="true">
+        <div data-art="lizard"></div>
+        <div data-art="doghouse"></div>
+        <div class="ph" data-art="miffyIcon"></div>
+        <div data-art="bears"></div>
+        <div data-art="hex"></div>
+        <div data-art="lizard" class="flip"></div>
+      </div>
+      <p>made with love (and javascript) for <span class="him"></span> · dec 19, 2026</p>
+      <p class="mono">🦎 lizard 🦎 <span class="hint">(psst: type “lizard”)</span></p>
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Close">✕</button>
+    <button class="lb-prev" aria-label="Previous">‹</button>
+    <img alt="" />
+    <button class="lb-next" aria-label="Next">›</button>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="art.js"></script>
+  <script src="app.js"></script>
+  <script src="race.js"></script>
+  <script src="extras.js"></script>
+</body>
+</html>
